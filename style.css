@@ -1,0 +1,95 @@
+.bada{margin: auto;
+    min-height: 700px;
+    width: 90%;
+    max-width: 600px;
+    border: 3px solid black;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding:5px;
+    background-image: url("bg.avif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.span{text-align: center;
+    color: rgb(0, 0, 0);
+    background-color: rgb(255, 182, 182);
+    font-size: larger;
+    font-weight: bold;
+    padding: 2px;
+}
+.info{padding : 2px;
+    font-weight: 800;
+    background-color: bisque;
+}
+.naam{padding: 5px;
+    font-weight: 600;
+    display: flex;
+    gap: 5px;}
+
+.naa {
+    padding: 10px;
+    font-weight: 600;
+    display: flex;
+    text-align: center;
+    flex-direction: column;   
+    /* background-color: rgb(217, 237, 227); */
+}
+
+/* specific spacing */
+.question {
+    margin-bottom: 12px;
+}
+
+.radio-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 12px;
+    justify-content: center;
+}
+.he{
+    /* background-color: rgb(212, 233, 223); */
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.try{text-align: center;}
+.yes{
+    background-color: rgb(249, 233, 212);
+}
+.button{text-align: center;
+      padding-bottom: 6px;}
+
+body {
+   background-color: rgb(255, 188, 125);
+}
+
+button {
+    border: none;
+    background-color: #ff741e;
+    color: white;
+    font-weight: bold;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ff8031;
+}
+
+@media (max-width: 600px) {
+    
+    .he {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .naam {
+        flex-direction: column;
+    }
+
+    input, select {
+        width: 100%;
+    }
+}
